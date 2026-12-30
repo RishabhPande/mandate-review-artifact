@@ -1,0 +1,65 @@
+{
+  "checks": [
+    {
+      "check": "no label-derived column in feature lists",
+      "passed": true,
+      "detail": "feature lists clean"
+    },
+    {
+      "check": "seed 0: labels match independent recomputation from true values",
+      "passed": true,
+      "detail": "111889/111889 rows match"
+    },
+    {
+      "check": "seed 0: prior 30d sum matches independent deque recomputation",
+      "passed": true,
+      "detail": "max abs difference 1.09e-11 over 111889 rows"
+    },
+    {
+      "check": "seed 0: label cumulative sums match independent recomputation",
+      "passed": true,
+      "detail": "max abs difference 0.00e+00"
+    },
+    {
+      "check": "seed 0: every principal in exactly one split",
+      "passed": true,
+      "detail": "2000 principals checked"
+    },
+    {
+      "check": "seed 0: every twin group in exactly one split",
+      "passed": true,
+      "detail": "300 twin groups checked"
+    },
+    {
+      "check": "seed 0: no single feature separates OUT-B from OUT-M at or above AUC 0.9",
+      "passed": true,
+      "detail": "worst feature amount_ratio_obs with AUC 0.680 over 6175 OUT-B/OUT-M rows; full table in results/leakage_audit_feature_aucs.csv"
+    },
+    {
+      "check": "seed 1: labels match independent recomputation from true values",
+      "passed": true,
+      "detail": "111023/111023 rows match"
+    },
+    {
+      "check": "seed 1: prior 30d sum matches independent deque recomputation",
+      "passed": true,
+      "detail": "max abs difference 2.55e-11 over 111023 rows"
+    },
+    {
+      "check": "seed 1: label cumulative sums match independent recomputation",
+      "passed": true,
+      "detail": "max abs difference 0.00e+00"
+    },
+    {
+      "check": "seed 1: every principal in exactly one split",
+      "passed": true,
+      "detail": "2000 principals checked"
+    },
+    {
+      "check": "seed 1: every twin group in exactly one split",
+      "passed": true,
+      "detail": "300 twin groups checked"
+    }
+  ],
+  "passed": true
+}

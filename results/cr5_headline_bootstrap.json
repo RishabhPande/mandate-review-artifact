@@ -1,0 +1,18 @@
+{
+  "complete": {
+    "contrast": "D5 severity loss per 1,000 (level)",
+    "point_per_1000": 4.96697644556894,
+    "ci95": [
+      2.903781714628653,
+      7.18961020727885
+    ]
+  },
+  "mcar_rho0.5": {
+    "contrast": "HYB_ML_B minus ML_ONLY total cost per 1,000",
+    "point_per_1000": -13.993396620180762,
+    "ci95": [
+      -16.889126254660273,
+      -11.505628740512352
+    ]
+  }
+}

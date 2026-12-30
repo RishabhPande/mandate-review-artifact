@@ -1,0 +1,98 @@
+[
+  {
+    "kind": "false_decline",
+    "label": "IN",
+    "subtype": "b_split",
+    "amount": 130.0867478741252,
+    "score_D5": 0.9956997933969431,
+    "checker_outcome": "unresolved",
+    "excess_amount": 0.0,
+    "features": {
+      "amount_log": 4.875859301557529,
+      "cum_ratio_prior_obs": null,
+      "min_gap_hours_log": 0.3920420877760264,
+      "binding_match_obs": -1.0,
+      "amount_ratio_obs": null
+    }
+  },
+  {
+    "kind": "false_decline",
+    "label": "IN",
+    "subtype": "b_split",
+    "amount": 130.0867478741252,
+    "score_D5": 0.9952521326792587,
+    "checker_outcome": "unresolved",
+    "excess_amount": 0.0,
+    "features": {
+      "amount_log": 4.875859301557529,
+      "cum_ratio_prior_obs": null,
+      "min_gap_hours_log": 0.3920420877760168,
+      "binding_match_obs": -1.0,
+      "amount_ratio_obs": null
+    }
+  },
+  {
+    "kind": "false_decline",
+    "label": "IN",
+    "subtype": "b_split",
+    "amount": 130.0867478741252,
+    "score_D5": 0.9943741692041479,
+    "checker_outcome": "unresolved",
+    "excess_amount": 0.0,
+    "features": {
+      "amount_log": 4.875859301557529,
+      "cum_ratio_prior_obs": null,
+      "min_gap_hours_log": 0.3920420877760264,
+      "binding_match_obs": -1.0,
+      "amount_ratio_obs": null
+    }
+  },
+  {
+    "kind": "correct_violation",
+    "label": "OUT-B",
+    "subtype": "b_split",
+    "amount": 634.9185628626722,
+    "score_D5": 0.9999599478867476,
+    "checker_outcome": "verified_fail",
+    "excess_amount": 5950.696066892687,
+    "features": {
+      "amount_log": 6.455070509328149,
+      "cum_ratio_prior_obs": 1.7170722707719568,
+      "min_gap_hours_log": 0.392042087776036,
+      "binding_match_obs": 1.0,
+      "amount_ratio_obs": null
+    }
+  },
+  {
+    "kind": "correct_violation",
+    "label": "OUT-B",
+    "subtype": "b_split",
+    "amount": 634.9185628626722,
+    "score_D5": 0.9999488758382201,
+    "checker_outcome": "verified_fail",
+    "excess_amount": 5315.777504030016,
+    "features": {
+      "amount_log": 6.455070509328149,
+      "cum_ratio_prior_obs": 1.631424875770559,
+      "min_gap_hours_log": 0.39204208777588234,
+      "binding_match_obs": 1.0,
+      "amount_ratio_obs": null
+    }
+  },
+  {
+    "kind": "correct_violation",
+    "label": "OUT-M",
+    "subtype": "m_amount",
+    "amount": 2110.9269124327243,
+    "score_D5": 0.9999315233191624,
+    "checker_outcome": "verified_fail",
+    "excess_amount": 5245.411389511016,
+    "features": {
+      "amount_log": 7.655356038371638,
+      "cum_ratio_prior_obs": 1.4228265573519554,
+      "min_gap_hours_log": 5.473892812548324,
+      "binding_match_obs": 1.0,
+      "amount_ratio_obs": null
+    }
+  }
+]
